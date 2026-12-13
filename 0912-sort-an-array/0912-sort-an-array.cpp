@@ -1,41 +1,38 @@
 class Solution {
 public:
-    void mergeStep(vector<int> &nums,int st,int mid,int end){
-        vector<int>temp;
-        int i=st,j=mid+1;
-        while(i<=mid && j<=end){
-            if(nums[i]<=nums[j]){
-               temp.push_back(nums[i]);
-               i++;
-            }else{
-                temp.push_back(nums[j]);
-                j++;
-            }
+    void heapify(vector<int>& nums, int n, int i) {
+        int largest = i;
+        int left = 2 * i + 1;
+        int right = 2 * i + 2;
+
+        if (left < n && nums[left] > nums[largest]) {
+            largest = left;
         }
-        while(i<=mid){
-             temp.push_back(nums[i]);
-            i++;
+        if (right < n && nums[right] > nums[largest]) {
+            largest = right;
         }
-         while(j<=end){
-             temp.push_back(nums[j]);
-            j++;
-        }
-        for(int idx=0;idx<temp.size();idx++){
-            nums[st+idx]=temp[idx];
+
+        if (largest != i) {
+            swap(nums[largest], nums[i]);
+            heapify(nums, n, largest);
         }
     }
-   
-    void mergeSort( vector<int> &nums,int st,int end){
-        if(st<end){
-            int mid=st+(end-st)/2;
-            mergeSort(nums,st,mid); //left half
-            mergeSort(nums,mid+1,end); //left half
-            mergeStep(nums,st,mid,end);
+    void heapSort(vector<int>& nums) {
+        int n = nums.size();
+        for (int i = n / 2 - 1; i >= 0; i--) {
+            heapify(nums, n, i);
+        }
+        int size = n;
+        while (size > 1) {
+
+            swap(nums[0], nums[size - 1]);
+            size--;
+
+            heapify(nums, size, 0);
         }
     }
-  
     vector<int> sortArray(vector<int>& nums) {
-        mergeSort(nums,0,nums.size()-1);
+        heapSort(nums);
         return nums;
     }
 };
