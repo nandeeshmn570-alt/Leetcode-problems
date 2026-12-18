@@ -1,32 +1,30 @@
 class Solution {
 public:
     int timeRequiredToBuy(vector<int>& tickets, int k) {
-        queue<int> q;
-        int size = 0;
-        for (int num : tickets) {
-            q.push(num);
-            size++;
+        queue<pair<int, int>> q;
+
+        for (int i = 0; i < tickets.size(); i++) {
+            q.push({tickets[i], i});
         }
-        int change = size;
+
         int count = 0;
-        while (q.size() > 0) {
-            int curr = q.front();
+
+        while (!q.empty()) {
+            auto curr = q.front();
             q.pop();
-            curr--;
+
+            curr.first--;
             count++;
-            if (curr == 0 && k == 0) {
-                return count;
-            } else if (curr != 0 && k == 0) {
-                k = change;
-                q.push(curr);
-            } else if (curr == 0 && k != 0) {
-                change--;
-            } else if (curr != 0 && k != 0) {
+
+            if (curr.first == 0) {
+                if (curr.second == k)
+                    return count;
+            }
+            else {
                 q.push(curr);
             }
-
-            k--;
         }
-        return -1;
+
+        return count;
     }
 };
