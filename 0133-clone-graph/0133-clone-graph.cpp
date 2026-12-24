@@ -33,7 +33,7 @@ public:
         Node* newNode = new Node(node->val);
         mp[node] = newNode;
 
-        for (auto it : node->neighbors) {
+        for (Node* it : node->neighbors) {
             newNode->neighbors.push_back(cloneGraph(it));
         }
 
