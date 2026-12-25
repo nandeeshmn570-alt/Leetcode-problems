@@ -11,6 +11,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0027-remove-element](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0027-remove-element/) | Easy |
 | [0042-trapping-rain-water](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0042-trapping-rain-water/) | Hard |
 | [0049-group-anagrams](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0049-group-anagrams/) | Medium |
+| [0079-word-search](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0079-word-search/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
@@ -71,6 +72,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0079-word-search](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0079-word-search/) | Medium |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0542-01-matrix](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0542-01-matrix/) | Medium |
 | [2596-check-knight-tour-configuration](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/2596-check-knight-tour-configuration/) | Medium |
@@ -123,6 +125,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0079-word-search](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0079-word-search/) | Medium |
 | [0098-validate-binary-search-tree](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0099-recover-binary-search-tree](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0099-recover-binary-search-tree/) | Medium |
 | [0100-same-tree](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0100-same-tree/) | Easy |
@@ -256,6 +259,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0049-group-anagrams](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0049-group-anagrams/) | Medium |
 | [0067-add-binary](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0067-add-binary/) | Easy |
 | [0076-minimum-window-substring](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0076-minimum-window-substring/) | Hard |
+| [0079-word-search](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0079-word-search/) | Medium |
 | [0257-binary-tree-paths](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0257-binary-tree-paths/) | Easy |
 | [0290-word-pattern](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0290-word-pattern/) | Easy |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
@@ -352,6 +356,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0079-word-search](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0079-word-search/) | Medium |
 | [0113-path-sum-ii](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0113-path-sum-ii/) | Medium |
 | [0257-binary-tree-paths](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0257-binary-tree-paths/) | Easy |
 ## Binary Search Tree
