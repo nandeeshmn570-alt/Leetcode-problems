@@ -9,6 +9,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0001-two-sum/) | Easy |
 | [0004-median-of-two-sorted-arrays](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0027-remove-element](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0027-remove-element/) | Easy |
+| [0040-combination-sum-ii](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0040-combination-sum-ii/) | Medium |
 | [0042-trapping-rain-water](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0042-trapping-rain-water/) | Hard |
 | [0049-group-anagrams](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0049-group-anagrams/) | Medium |
 | [0079-word-search](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0079-word-search/) | Medium |
@@ -356,6 +357,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0040-combination-sum-ii](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0040-combination-sum-ii/) | Medium |
 | [0079-word-search](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0079-word-search/) | Medium |
 | [0113-path-sum-ii](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0113-path-sum-ii/) | Medium |
 | [0257-binary-tree-paths](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0257-binary-tree-paths/) | Easy |
