@@ -475,6 +475,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0067-add-binary](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0067-add-binary/) | Easy |
+| [0201-bitwise-and-of-numbers-range](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0201-bitwise-and-of-numbers-range/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
