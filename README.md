@@ -67,6 +67,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0290-word-pattern](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0290-word-pattern/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0947-most-stones-removed-with-same-row-or-column/) | Medium |
 | [1207-unique-number-of-occurrences](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/2385-amount-of-time-for-binary-tree-to-be-infected/) | Medium |
@@ -149,6 +150,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0662-maximum-width-of-binary-tree](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0783-minimum-distance-between-bst-nodes/) | Easy |
 | [0785-is-graph-bipartite](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0947-most-stones-removed-with-same-row-or-column/) | Medium |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/2385-amount-of-time-for-binary-tree-to-be-infected/) | Medium |
 | [2596-check-knight-tour-configuration](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/2596-check-knight-tour-configuration/) | Medium |
@@ -540,11 +542,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0785-is-graph-bipartite](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0947-most-stones-removed-with-same-row-or-column/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0133-clone-graph](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0133-clone-graph/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0947-most-stones-removed-with-same-row-or-column/) | Medium |
 ## Graph Coloring
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -553,4 +557,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0785-is-graph-bipartite](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0947-most-stones-removed-with-same-row-or-column](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0947-most-stones-removed-with-same-row-or-column/) | Medium |
 <!---LeetCode Topics End-->
