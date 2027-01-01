@@ -1,31 +1,48 @@
 class Solution {
 public:
-    bool isCycle(int u, int target, vector<int>& vis, vector<int>adj[]) {
-        vis[u] = true;
-        if (u == target)
-            return true;
-        for (int v : adj[u]) {
-            if (!vis[v]) {
-                if (isCycle(v, target, vis, adj)) {
-                    return true;
-                }
+    class DSU {
+    public:
+        int n;
+        vector<int> par, rank;
+        DSU(int n) {
+            this->n = n;
+            for (int i = 0; i < n; i++) {
+                par.push_back(i);
+                rank.push_back(0);
             }
         }
-        return false;
-    }
+        int find(int x) {
+            if (par[x] == x)
+                return x;
+            return par[x] = find(par[x]);
+        }
+        bool unionByrank(int u, int v) {
+            int parU = find(u);
+            int parV = find(v);
+
+            if (parU == parV)
+                return false;
+
+            if (rank[parU] == rank[parV]) {
+                par[parV] = parU;
+                rank[parU]++;
+            } else if (rank[parU] > rank[parV]) {
+                par[parV] = parU;
+            } else {
+                par[parU] = parV;
+            }
+            return true;
+        }
+    };
+
     vector<int> findRedundantConnection(vector<vector<int>>& edges) {
         int n = edges.size();
-        vector<int> adj[n + 1];
-        for (int i = 0; i < n; i++) {
-            int u = edges[i][0];
-            int v = edges[i][1];
+        DSU dsu(n + 1);
 
-            vector<int> vis(n + 1, false);
-            if (isCycle(u, v, vis, adj)) {
-                return {u, v};
+        for (auto& e : edges) {
+            if (!dsu.unionByrank(e[0], e[1])) {
+                return {e[0], e[1]};
             }
-            adj[u].push_back(v);
-            adj[v].push_back(u);
         }
         return {};
     }
