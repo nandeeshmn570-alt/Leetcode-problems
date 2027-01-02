@@ -43,6 +43,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0739-daily-temperatures](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0739-daily-temperatures/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0912-sort-an-array](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0912-sort-an-array/) | Medium |
+| [0977-squares-of-a-sorted-array](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1046-last-stone-weight](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/1046-last-stone-weight/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/1207-unique-number-of-occurrences/) | Easy |
@@ -303,6 +304,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0632-smallest-range-covering-elements-from-k-lists/) | Hard |
 | [0905-sort-array-by-parity](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0912-sort-an-array](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0912-sort-an-array/) | Medium |
+| [0977-squares-of-a-sorted-array](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/4056-number-of-intersecting-interval-pairs-i/) | Easy |
@@ -356,6 +358,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0443-string-compression](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0443-string-compression/) | Medium |
 | [0455-assign-cookies](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0455-assign-cookies/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0905-sort-array-by-parity/) | Easy |
+| [0977-squares-of-a-sorted-array](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/1721-swapping-nodes-in-a-linked-list/) | Medium |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/nandeeshmn570-alt/Leetcode--problems/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
